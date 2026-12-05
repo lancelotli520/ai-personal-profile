@@ -65,5 +65,5 @@
 ## 维护方式
 
 - 每次只改一个主题，提交信息使用 `docs: 更新<章节名>`。
-- 待补充的事项请开 Issue，模板位于 [.github/ISSUE_TEMPLATE/profile_update.md](.github/ISSUE_TEMPLATE/profile_update.md)。
+- 待补充的事项请开 Issue，建议标题以 `[档案更新]` 开头；当前仓库已有三个待办 Issue。
 - 查看历史、撤销改动与回退版本的命令见 [VERSIONING.md](VERSIONING.md)。
